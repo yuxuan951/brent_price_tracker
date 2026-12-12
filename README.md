@@ -18,7 +18,7 @@ A Python project analysing monthly Brent crude oil prices from January 2016 to N
 | Biggest monthly rise | +59.8% (May 2020) |
 | Biggest monthly fall | −42.6% (Apr 2020) |
 | Maximum drawdown | −77.3% (Oct 2018 peak to Apr 2020) |
-| Monthly volatility | 12.2% |
+| Annual volatility | 42.3% |
 
 ## How to run
 Open the notebook in Google Colab (File → Upload notebook) and run each cell from top to bottom. The data is built into the notebook, so nothing else is needed.
